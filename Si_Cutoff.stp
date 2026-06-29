@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project>
+  <Version>20.1</Version>
+  <Reference>{5C6C75E6-F3D2-4C3A-8B98-0C15658C6FE8}</Reference>
+  <DocumentManager>
+    <Document>
+      <ID>{CCD77903-E1EA-4EFB-83F1-9F845B2106DF}</ID>
+      <Paths>1</Paths>
+      <URL>.\Si.xsd</URL>
+    </Document>
+  </DocumentManager>
+  <ViewRegistry>
+    <Frame>
+      <Active>true</Active>
+      <Left>0</Left>
+      <Top>0</Top>
+      <Width>860</Width>
+      <Height>364</Height>
+      <Maximized>true</Maximized>
+      <Minimized>false</Minimized>
+      <View>
+        <Active>true</Active>
+        <DocumentID>{CCD77903-E1EA-4EFB-83F1-9F845B2106DF}</DocumentID>
+        <Type>SVViewer3D.Viewer3DControl</Type>
+      </View>
+    </Frame>
+  </ViewRegistry>
+  <DocumentEventManager>
+  </DocumentEventManager>
+</Project>

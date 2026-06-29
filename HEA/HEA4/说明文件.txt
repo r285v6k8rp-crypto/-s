@@ -1,0 +1,3 @@
+corrdump -l=rndstr.in -ro -noe -nop -clus -2=2.6 ; getclus
+44
+55

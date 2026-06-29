@@ -1,0 +1,24 @@
+#Global Parameters
+ISTART =  0            #(Read existing wavefunction, if there)
+ISPIN  =  1            #(Non-Spin polarised DFT)
+ICHARG =  2            #(Non-self-consistent: GGA/LDA band structures)
+LREAL  = .FALSE.       #(Projection operators: automatic)
+ENCUT  =  400          ##(Cut-off energy for plane wave basis set, in eV)
+
+LWAVE  = .FALSE.       #(Write WAVECAR or not)
+LCHARG = .TRUE.        #(Write CHGCAR or not)
+ADDGRID= .TRUE.        #(Increase grid, helps GGA convergence)
+LASPH  = .TRUE.        #(Give more accurate total energies and band structure calculations)
+PREC   = Accurate      #(Accurate strictly avoids any aliasing or wrap around errors)
+
+EDIFF = 1E-6           #能量的收敛条件
+NCORE = 32
+
+#Lattice Relaxation
+NSW    =  300          #(number of ionic steps)
+ISMEAR =  0            #(gaussian smearing method )
+SIGMA  =  0.05         #(please check the width of the smearing)
+IBRION =  2            #(Algorithm: 0-MD, 1-Quasi-New, 2-CG)
+ISIF   =  3            #(optimize atomic coordinates and lattice parameters)位置形状都优化
+EDIFFG = -0.001      #(Ionic convergence, eV/A)受力收敛条件
+ 

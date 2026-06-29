@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(str2poscar --help)",
+      "Bash(str2poscar)",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(str2poscar *)"
+    ]
+  }
+}
